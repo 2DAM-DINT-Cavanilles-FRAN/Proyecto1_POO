@@ -19,6 +19,7 @@ public class Auto extends Vehiculo {
 
     @Override
     public String mostrarInfo(){
+        System.out.println("Mi primera vez en github");
         return super.mostrarInfo() + "\nTipo de combustible: " + tipoCombustible + "\n--- Tipo: Auto ---";
     }
     
